@@ -118,8 +118,6 @@ Per-class F1 on the validation set:
 3. Use it in the App Lab video object detection brick.
 4. Update `LABELS` and `DISPLAY_LABELS` in `main.py`, then the icons and `LABEL_MAP` in `sketch.ino`.
 
-Screenshots of the dataset and training results are in [`docs/`](docs/).
-
 
 ## What's next
 
