@@ -1,6 +1,3 @@
-# HapticReach
-Handheld tool finder on the Arduino UNO Q: a USB camera and Edge Impulse object detection locate a chosen tool, then an LED matrix and haptic motor guide your hand to it.
-
 # Haptic Reach
 
 Ever put a tool down on your workbench, looked away for a second, and then had no idea where it went? That's the problem I'm trying to solve here.
