@@ -8,7 +8,7 @@ It runs on an **Arduino UNO Q**, with a custom object detection model I trained 
 
 > **This is a work in progress.** Detection, object selection, the LED guidance and the haptic pulses all work. The enclosure, battery setup and smarter haptic patterns are still being worked on.
 
-The full story is on [Hackster](https://www.hackster.io/maro-michailidou/haptic-reach-handheld-tool-finder-f453ac).
+The full story is on [Hackster.io](https://www.hackster.io/maro-michailidou/haptic-reach-handheld-tool-finder-f453ac).
 
 ![Haptic Reach prototype on the workbench](haptic-reach-prototyping.jpg)
 
