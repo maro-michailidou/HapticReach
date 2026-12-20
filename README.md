@@ -51,15 +51,17 @@ One thing that cost me some time: `matrix.draw()` wants 0 to 7 grayscale values,
 
 - Arduino UNO Q
 - Logitech HD Pro USB webcam
-- Seeed Grove Haptic Motor
+- 3.3V Haptic Motor
 - Two push buttons
 - A battery for portable power
+- STULN2803A integrated circuit
 
 Wiring:
 
 - Up button: D10, wired to 3.3 V (internal pulldown)
 - Down button: D12, wired to 3.3 V (internal pulldown)
 - Haptic motor driver: D5 (PWM)
+- Haptic motor: PWM from D5 into an STULN2803A (Darlington array) that switches the motor
 
 The enclosure is designed in Autodesk Fusion but it is still a work in progress unfortunately. 
 
